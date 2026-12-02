@@ -10,6 +10,7 @@
 
 | Repository | Stack | Overview |
 | :--- | :--- | :--- |
+| [opportunity-coordinate](https://github.com/zitao4588-create/opportunity-coordinate) | 机会坐标 — Verified AI & remote work navigation (Cloudflare Workers + GitHub Actions) |
 | [fridge-app](https://github.com/zitao4588-create/fridge-app) | JavaScript · Node.js (`node:sqlite`) · WXML | **Fridge Radar (冰箱小雷达)** — Zero-dependency Node.js SQLite backend + native WeChat Mini Program for household food expiry & inventory tracking. |
 | [goal-task-prompt](https://github.com/zitao4588-create/goal-task-prompt) | Python · Agent Skill | Turn rough requests into verifiable `/goal` prompts, Loop Cards, and multi-agent execution plans. |
 | [industry-research-production-table](https://github.com/zitao4588-create/industry-research-production-table) | TypeScript · Next.js · pnpm | **Industry Research OS** — Structured public-web evidence collection, verification, and industry research pipeline. |
