@@ -22,6 +22,12 @@ This index maps all public repositories under `zitao4588-create` so any LLM or c
 - **Architecture**: pnpm workspace (`packages/industry-research`, `apps/studio`, `scripts/`).
 - **Key Files**: `README.md`, `overview.md`, `package.json`, `packages/industry-research/`.
 
+### `zitao4588-create/opportunity-coordinate`
+- **URL**: https://github.com/zitao4588-create/opportunity-coordinate
+- **Domain**: 机会坐标 — AI monetization & verified remote freelance navigation directory with tiered automated health checks.
+- **Architecture**: Vinext / Next.js + Vite + Cloudflare Workers + GitHub Actions tiered patrol.
+- **Key Files**: `README.md`, `DESIGN.md`, `DEPLOYMENT_RUNBOOK.md`, `MONITORING_RUNBOOK.md`, `app/`, `lib/`, `scripts/`.
+
 ## 2. Agent Skills & Workflows
 
 ### `zitao4588-create/goal-task-prompt`
