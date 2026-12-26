@@ -56,3 +56,8 @@ This index maps all public repositories under `zitao4588-create` so any LLM or c
 - **URL**: https://github.com/zitao4588-create/wardrobe-ios-app
 - **Domain**: Expo + React Native + TypeScript iOS wardrobe prototype.
 - **Key Files**: `README.md`, `package.json`, `app/`, `src/`.
+
+### `zitao4588-create/astra-code-cinema`
+- **URL**: https://github.com/zitao4588-create/astra-code-cinema
+- **Domain**: Pure-code 4K 3D & CUDA cinema built with GPT-6.3 Astra (zero generative video AI) for YC × OpenAI "12 Days of Astra" — includes `rocket-nozzle-3d/` (Blender 5.2 Cycles OptiX + 4 CUDA C++ kernels) and `ink-and-sand-cuda/` (single 901-line CUDA C++ 16-bit RGB kernel + decoupled Python subjects).
+- **Key Files**: `README.md`, `rocket-nozzle-3d/README.md`, `rocket-nozzle-3d/PROMPTS.md`, `ink-and-sand-cuda/README.md`, `ink-and-sand-cuda/PROMPTS.md`.
