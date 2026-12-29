@@ -45,6 +45,11 @@ This index maps all public repositories under `zitao4588-create` so any LLM or c
 - **Domain**: Generative Engine Optimization (GEO) diagnosis workflows, templates, and H5 audit app.
 - **Key Files**: `README.md`, `apps/ai-exposure-check-h5/`, `workflows/`, `templates/`.
 
+### `zitao4588-create/wechat-ai-memory`
+- **URL**: https://github.com/zitao4588-create/wechat-ai-memory
+- **Domain**: Read-only macOS WeChat 4.x personal AI memory base (inline voice transcription via transient Metal `whisper.cpp` with 0 MB idle RAM, Apple Vision OCR, PDF/Office excerpts, transfers & merged forwards) synced to local Obsidian/WebDAV or Google Drive for local Agents, ChatGPT Dot & Gemini.
+- **Key Files**: `README.md`, `docs/SOP.md`, `docs/ARCHITECTURE.md`, `src/wechat_ai_memory/`, `prompts/`, `colab/`, `tests/test_self_test.py`.
+
 ## 3. Interactive Games & Prototypes
 
 ### `zitao4588-create/monday-survival`
